@@ -17,6 +17,13 @@
         <changefreq>weekly</changefreq>
         <priority>0.5</priority>
     </url>
+{% for p in site.pages %}{% if p.app %}
+    <url>
+        <loc>{{ site.url }}{{ p.url }}</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+{% endif %}{% endfor %}
 {% for post in site.posts %}
     <url>
         <loc>{{ site.url }}{{ post.url }}</loc>
