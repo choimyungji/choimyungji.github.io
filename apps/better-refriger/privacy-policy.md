@@ -2,7 +2,7 @@
 layout: page
 title: 더나은냉장고 개인정보처리방침
 app: 더나은냉장고
-permalink: /privacy-policy/better-refriger/
+permalink: /apps/better-refriger/privacy-policy.html
 comment: false
 ---
 

@@ -2,7 +2,7 @@
 layout: page
 title: 문장(BetterSentence) 개인정보처리방침
 app: 문장(BetterSentence)
-permalink: /privacy-policy/better-sentence/
+permalink: /apps/better-sentence/privacy-policy.html
 comment: false
 ---
 
